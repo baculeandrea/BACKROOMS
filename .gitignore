@@ -1,0 +1,69 @@
+# Archivos y carpetas generados automáticamente por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.log
+# Archivos de respaldo de Blender
+*.blend1
+*.blend1.meta
+# Capturas de memoria y grabaciones (pueden ser grandes y contener datos sensibles)
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+# Ignorar herramientas del Asset Store (descomentar si es necesario)
+# /[Aa]ssets/AssetStoreTools*
+# Archivos generados por JetBrains Rider
+/[Aa]ssets/Plugins/Editor/JetBrains*
+*.DotSettings.user
+# Caché de Visual Studio y Gradle
+vs/
+gradle/
+# Archivos de solución y proyecto generados automáticamente
+ExportedObj/
+consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+# Archivos meta generados por Unity3D
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+# Informes de errores generados por Unity3D
+sysinfo.txt
+# Archivos auto-generados por Mono en caso de fallos
+mono_crash.*
+# Archivos de compilación (APK, AAB, etc.)
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+# Archivos generados por Crashlytics
+crashlytics-build.properties
+# Archivos generados por TestRunner
+InitTestScene*.unity*
+# Ignorar Addressables predeterminados antes de personalizaciones del usuario
+/ServerData/
+/[Aa]ssets/StreamingAssets/aa*
+/[Aa]ssets/AddressableAssetsData/link.xml*
+/[Aa]ssets/Addressables_Temp*
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+# Archivos auto-generados por Visual Scripting en Unity
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db*
+/[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers*
+# Escenas auto-generadas por pruebas en modo Play
+/[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*

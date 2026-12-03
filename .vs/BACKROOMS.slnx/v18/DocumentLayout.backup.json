@@ -1,12 +1,54 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:54:01.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LSRoomNavigator.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
+              "RelativeDocumentMoniker": "Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
+              "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
+              "RelativeToolTip": "Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:13:27.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

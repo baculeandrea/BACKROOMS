@@ -19,6 +19,10 @@ public class PlayerMovement : MonoBehaviour
 
     private InputSystem_Actions actions;
 
+    private Animator animator;
+
+    private int speedHash = Animator.StringToHash("Speed");
+
     private void OnEnable()
     {
         actions.Enable();
@@ -40,6 +44,7 @@ public class PlayerMovement : MonoBehaviour
         }
 
         moveAction = InputSystem.actions.FindAction("Move");
+        animator = GetComponentInChildren<Animator>();
     }
 
     private void Update()
@@ -60,6 +65,8 @@ public class PlayerMovement : MonoBehaviour
         verticalVelocity += gravity * Time.deltaTime;
 
         Vector3 velocity = move * speed + Vector3.up * verticalVelocity;
+
+        animator.SetFloat(speedHash, (move * speed).magnitude, 0.1f, Time.deltaTime);
         controller.Move(velocity * Time.deltaTime);
 
         if (move.sqrMagnitude > 0.001f)

@@ -12,11 +12,14 @@ public class PlayerMovement : MonoBehaviour
     private float gravity = -20f;
     [SerializeField]
     private Transform cameraTransform;
-
+    [SerializeField]
+    private float jumpHeight = 1f;
+    private Vector3 velocity;
     private CharacterController controller;
     private InputAction moveAction;
     private float verticalVelocity;
 
+    private bool isGrounded;
     private InputSystem_Actions actions;
 
     private Animator animator;
@@ -44,7 +47,9 @@ public class PlayerMovement : MonoBehaviour
         }
 
         moveAction = InputSystem.actions.FindAction("Move");
+        
         animator = GetComponentInChildren<Animator>();
+        
     }
 
     private void Update()
@@ -75,4 +80,12 @@ public class PlayerMovement : MonoBehaviour
             transform.rotation = Quaternion.RotateTowards(transform.rotation, look, turnSpeed * Time.deltaTime);
         }
     }
+    public void OnJump(InputAction.CallbackContext context)
+    {
+        if (context.performed && isGrounded)
+        {
+            velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
+        }
+    }
+
 }

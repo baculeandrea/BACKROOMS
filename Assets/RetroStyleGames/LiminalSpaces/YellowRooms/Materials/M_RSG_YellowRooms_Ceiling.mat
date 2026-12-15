@@ -84,7 +84,7 @@ Material:
     - _BlendModePreserveSpecular: 1
     - _CastShadows: 1
     - _ConservativeDepthOffsetEnable: 0
-    - _Cull: 2
+    - _Cull: 0
     - _CullMode: 2
     - _CullModeForward: 2
     - _DepthOffsetEnable: 0

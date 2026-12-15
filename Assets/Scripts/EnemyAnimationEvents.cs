@@ -6,7 +6,6 @@ public class EnemyAnimationEvents : MonoBehaviour
 
     private void Awake()
     {
-
         enemy = GetComponentInParent<EnemyController>();
     }
 
@@ -17,6 +16,4 @@ public class EnemyAnimationEvents : MonoBehaviour
             enemy.DealDamage();
         }
     }
-
-
 }

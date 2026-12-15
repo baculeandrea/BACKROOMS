@@ -4,9 +4,10 @@ using UnityEngine.AI;
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 
 
-    [RequireComponent(typeof(NavMeshAgent))]
+[RequireComponent(typeof(NavMeshAgent))]
 
     public class EnemyController : MonoBehaviour
     {
@@ -35,6 +36,7 @@ using System.Collections.Generic;
         [SerializeField]
         private float viewDistance = 20f;
 
+    [SerializeField] private GameObject iconoAlerta;
 
      
         [SerializeField, Range(0f, 360f)]
@@ -285,6 +287,8 @@ using System.Collections.Generic;
                     UpdateAttack();
                     break;
             }
+          iconoAlerta.SetActive(seesPlayer);
+
         }
 
 
@@ -387,17 +391,18 @@ using System.Collections.Generic;
         }
 
 
-        private void EnterAttack()
-        {
-            state = EnemyState.Attack;
-            agent.isStopped = true; // Deja de seguir la ruta
-            agent.ResetPath(); // Borramos la ruta
-            agent.velocity = Vector3.zero; // para que no se deslice al parar
-            attackTimer = 0f;
-        }
+    private void EnterAttack()
+    {
+        state = EnemyState.Attack;
+        agent.isStopped = true;
+        agent.ResetPath();
+
+        attackTimer = attackCooldown;
+        animator.SetTrigger(attackHash);
+    }
 
 
-        private void UpdateAttack()
+    private void UpdateAttack()
         {
             // Obtenemos el vector hacia el jugador
             // nuestro objetivo es rotar hasta apuntar el jugador
@@ -422,8 +427,8 @@ using System.Collections.Generic;
             // Si el tiempo es superior a 0, no golpeamos
             if (attackTimer > 0f)
             {
-                return;
-            }
+            SceneManager.LoadScene("GameOver");
+        }
 
 
             // le damos un margen del 20% de la distancia de ataque para que no alterne
@@ -437,7 +442,7 @@ using System.Collections.Generic;
 
 
             // Si sigue a tiro, le damos un golpe
-            animator.SetTrigger(attackHash);
+           
             attackTimer = attackCooldown;
         }
 
@@ -544,42 +549,50 @@ using System.Collections.Generic;
                 return;
             }
 
+        Vector3 hitCenter = transform.position + transform.forward * hitForwardOffset;
 
-            //// VERSIÓN 1: DISTANCIA Y ÁNGULO
-            //Vector3 toPlayer = player.position - transform.position;
-            //toPlayer.y = 0f;
-            //// Miramos si el jugador está cerca (con un margen de 20% más respecto a attackDistance)
-            //bool inRange = toPlayer.magnitude <= attackDistance * 1.2f;
-            //// Si está dentro de nuestro rango de ataque (60 convendría una variable)
-            //bool inFront = Vector3.Angle(transform.forward, toPlayer) <= 60f;
+        Collider[] hits = Physics.OverlapSphere(hitCenter, hitRadius, hitMask, QueryTriggerInteraction.Ignore);
 
+        if (hits.Length > 0)
+        {
+            SceneManager.LoadScene("GameOver");
+        }
 
-            //if (!inRange || !inFront)
-            //{
-            //    Debug.Log("GOLPE FALLADO");
-            //    return;
-            //}
-
-
-            //PlayerHealth health = player.GetComponent<PlayerHealth>();
+        //// VERSIÓN 1: DISTANCIA Y ÁNGULO
+        //Vector3 toPlayer = player.position - transform.position;
+        //toPlayer.y = 0f;
+        //// Miramos si el jugador está cerca (con un margen de 20% más respecto a attackDistance)
+        //bool inRange = toPlayer.magnitude <= attackDistance * 1.2f;
+        //// Si está dentro de nuestro rango de ataque (60 convendría una variable)
+        //bool inFront = Vector3.Angle(transform.forward, toPlayer) <= 60f;
 
 
-            //if (health != null)
-            //{
-            //    health.TakeDamage(attackDamage);
-            //}
+        //if (!inRange || !inFront)
+        //{
+        //    Debug.Log("GOLPE FALLADO");
+        //    return;
+        //}
 
 
-            //health?.TakeDamage(attackDamage);
+        //PlayerHealth health = player.GetComponent<PlayerHealth>();
 
 
-            // VERSIÓN 2: OVERLAP SPHERE
-            // Creamos una esfera delante del enemigo y obtenemos
-            // todos los objetos que estén en la hitmask
+        //if (health != null)
+        //{
+        //    health.TakeDamage(attackDamage);
+        //}
 
 
-            // Creamos el centro de la esfera delante de nosotors
-            Vector3 hitCenter = transform.position + transform.forward * hitForwardOffset;
+        //health?.TakeDamage(attackDamage);
+
+
+        // VERSIÓN 2: OVERLAP SPHERE
+        // Creamos una esfera delante del enemigo y obtenemos
+        // todos los objetos que estén en la hitmask
+
+
+        // Creamos el centro de la esfera delante de nosotors
+       //  Vector3 hitCenter = transform.position + transform.forward * hitForwardOffset;
 
 
             // Obtenemos todos los colliders que chocan con la esfera
@@ -587,7 +600,7 @@ using System.Collections.Generic;
             // hitMask: las máscaras a las que puede afectar la esfera
             // hitRadius: el radio de la propia esfera
             // QueryTriggerInteraction.Ignore: ignoramos los triggers
-            Collider[] hits = Physics.OverlapSphere(hitCenter, hitRadius, hitMask, QueryTriggerInteraction.Ignore);
+            //Collider[] hits = Physics.OverlapSphere(hitCenter, hitRadius, hitMask, QueryTriggerInteraction.Ignore);
 
 
             //foreach (Collider hit in hits)

@@ -3,6 +3,8 @@ using UnityEngine.UI;
 
 public class Inventory : MonoBehaviour
 {
+
+  
     public bool HasKey { get; set; }
 
     [SerializeField]
@@ -14,12 +16,15 @@ public class Inventory : MonoBehaviour
     [SerializeField]
     private AudioSource AudioSource;
 
+    private void Start()
+    {
+        KeyImage.enabled = false;
+    }
 
     public void CollectKey()
     {
         HasKey = true;
-        GetComponent<AudioSource>().PlayOneShot(CollectedKeyAudioClip);
+        AudioSource.PlayOneShot(CollectedKeyAudioClip);
         KeyImage.enabled = true;
     }
-
 }

@@ -3,28 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\JumpLinks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\JumpLinks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\enemyanimationevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyanimationevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD585FD7-D60A-88F2-6DFB-E9964F58AE90}|RetroStyleGames.LiminalSpaces.Demo.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\retrostylegames\\liminalspaces\\demo\\scripts\\lsroomnavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD585FD7-D60A-88F2-6DFB-E9964F58AE90}|RetroStyleGames.LiminalSpaces.Demo.csproj|solutionrelative:assets\\retrostylegames\\liminalspaces\\demo\\scripts\\lsroomnavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD585FD7-D60A-88F2-6DFB-E9964F58AE90}|RetroStyleGames.LiminalSpaces.Demo.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\retrostylegames\\liminalspaces\\demo\\scripts\\lsdoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AD585FD7-D60A-88F2-6DFB-E9964F58AE90}|RetroStyleGames.LiminalSpaces.Demo.csproj|solutionrelative:assets\\retrostylegames\\liminalspaces\\demo\\scripts\\lsdoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSDoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSDoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\enemyheadlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyheadlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\enemyheadlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyheadlook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\alumnat\\desktop\\backroom\\backrooms\\assets\\scripts\\victoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\victoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,11 +50,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
+              "Title": "Victoria.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\Victoria.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Victoria.cs",
+              "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\Victoria.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Victoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T18:09:32.547Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Door.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\Door.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Door.cs",
+              "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\Door.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Door.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA0wBwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:23:47.176Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\Inventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Inventory.cs",
+              "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\Inventory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:17:28.65Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "EnemyHeadLook.cs",
               "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\EnemyHeadLook.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyHeadLook.cs",
@@ -52,13 +110,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "EnemyController.cs",
               "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\EnemyController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyController.cs",
               "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\EnemyController.cs",
               "RelativeToolTip": "Assets\\Scripts\\EnemyController.cs",
-              "ViewState": "AgIAAMoBAAAAAAAAAAAowJMBAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAJQBAAAAAAAAAAAAAOwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T14:20:59.541Z",
               "EditorCaption": "",
@@ -66,7 +124,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "PlayerMovement.cs",
               "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\PlayerMovement.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
@@ -80,35 +138,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "LSDoor.cs",
               "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSDoor.cs",
               "RelativeDocumentMoniker": "Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSDoor.cs",
               "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSDoor.cs",
               "RelativeToolTip": "Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSDoor.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T15:14:09.638Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "LSRoomNavigator.cs",
               "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
               "RelativeDocumentMoniker": "Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
               "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
               "RelativeToolTip": "Assets\\RetroStyleGames\\LiminalSpaces\\Demo\\Scripts\\LSRoomNavigator.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T15:13:27.788Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "EnemyAnimationEvents.cs",
               "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\EnemyAnimationEvents.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyAnimationEvents.cs",
@@ -119,6 +173,20 @@
               "WhenOpened": "2026-12-15T14:14:18.584Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JumpLinks.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\JumpLinks.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\JumpLinks.cs",
+              "ToolTip": "C:\\Users\\Alumnat\\Desktop\\BackRoom\\BACKROOMS\\Assets\\Scripts\\JumpLinks.cs",
+              "RelativeToolTip": "Assets\\Scripts\\JumpLinks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T14:09:02.541Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
             }
           ]
         }

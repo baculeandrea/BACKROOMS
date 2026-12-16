@@ -232,6 +232,13 @@ public class EnemyController : MonoBehaviour
 
     void Update()
     {
+
+
+
+        if (Door.AlarmaActivada)
+        {
+            agent.SetDestination(player.position);
+        }
         // Por si el jugador no está referenciado
         if (player == null)
         {

@@ -39,6 +39,7 @@ public class PlayerMovement : MonoBehaviour
     private void Awake()
     {
         actions = new InputSystem_Actions();
+        actions.Player.Jump.performed += OnJump;
         controller = GetComponent<CharacterController>();
 
         if (cameraTransform == null)
@@ -54,6 +55,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        isGrounded = controller.isGrounded;
         Vector2 input = actions.Player.Move.ReadValue<Vector2>();
         Vector3 camForward = cameraTransform.forward;
         camForward.y = 0f;
@@ -84,7 +86,7 @@ public class PlayerMovement : MonoBehaviour
     {
         if (context.performed && isGrounded)
         {
-            velocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
+            verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
         }
     }
 

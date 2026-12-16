@@ -17,4 +17,9 @@ public class Botones : MonoBehaviour
     {
         Application.Quit();
     }
+
+    public void Menu()
+    {
+        SceneManager.LoadScene("pantalla principal");
+    }
 }

@@ -883,12 +883,22 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 943966547549199986, guid: 83ddbf71a1a78c84aa430dae683bfc94, type: 3}
       propertyPath: m_Name
-      value: Exit (1)
+      value: MENU
+      objectReference: {fileID: 0}
+    - target: {fileID: 1567432580460775200, guid: 83ddbf71a1a78c84aa430dae683bfc94, type: 3}
+      propertyPath: m_text
+      value: 'MENU
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 3257362275818204397, guid: 83ddbf71a1a78c84aa430dae683bfc94, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1741051217}
+    - target: {fileID: 3257362275818204397, guid: 83ddbf71a1a78c84aa430dae683bfc94, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Menu
+      objectReference: {fileID: 0}
     - target: {fileID: 7866220428768240656, guid: 83ddbf71a1a78c84aa430dae683bfc94, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

@@ -16,4 +16,6 @@ public class EnemyAnimationEvents : MonoBehaviour
             enemy.DealDamage();
         }
     }
+
+  
 }

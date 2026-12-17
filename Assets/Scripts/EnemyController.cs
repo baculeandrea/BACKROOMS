@@ -11,7 +11,7 @@ using UnityEngine.SceneManagement;
 
 public class EnemyController : MonoBehaviour
 {
-    private enum EnemyState { Patrol, Chase, Search, Attack }
+    private enum EnemyState { Patrol, Suspicious, Chase, Search, Attack }
 
     [Header("Referencias")]
     [SerializeField]
@@ -47,6 +47,12 @@ public class EnemyController : MonoBehaviour
     [SerializeField]
     private float eyeHeight = 0.6f;
 
+    [Header("Sospecha")]
+
+    [SerializeField] private UnityEngine.UI.Image barraSospecha;
+    [SerializeField] private float tiempoSospecha = 2f;
+
+    private float sospecha;
 
     [SerializeField]
     private float playerAminHeight;
@@ -193,6 +199,12 @@ public class EnemyController : MonoBehaviour
         {
             player = GameObject.FindWithTag("Player").transform;
         }
+
+
+
+        sospecha = 0f;
+        barraSospecha.fillAmount = 0f;
+
     }
 
 
@@ -291,6 +303,10 @@ public class EnemyController : MonoBehaviour
             case EnemyState.Attack:
                 UpdateAttack();
                 break;
+
+            case EnemyState.Suspicious:
+                UpdateSuspicious();
+                break;
         }
         iconoAlerta.SetActive(seesPlayer);
 
@@ -302,7 +318,7 @@ public class EnemyController : MonoBehaviour
         // Comprobamos si ha visto al jugador... si es así, pasamos al estado Chase
         if (seesPlayer)
         {
-            EnterChase();
+            EnterSuspicious();
             return;
         }
 
@@ -324,7 +340,40 @@ public class EnemyController : MonoBehaviour
         }
     }
 
+    private void EnterSuspicious()
+    {
+        state = EnemyState.Suspicious;
+        agent.isStopped = true;
+        sospecha = 0f;
+    }
 
+    private void UpdateSuspicious()
+    {
+        if (seesPlayer)
+        {
+            sospecha += Time.deltaTime;
+        }
+        else
+        {
+            sospecha -= Time.deltaTime;
+        }
+
+        sospecha = Mathf.Clamp(sospecha, 0f, tiempoSospecha);
+
+        barraSospecha.fillAmount = sospecha / tiempoSospecha;
+
+        if (sospecha >= tiempoSospecha)
+        {
+            barraSospecha.fillAmount = 1f;
+            EnterChase();
+        }
+
+        if (sospecha <= 0f && !seesPlayer)
+        {
+            barraSospecha.fillAmount = 0f;
+            EnterPatrol();
+        }
+    }
 
 
     /// <summary>

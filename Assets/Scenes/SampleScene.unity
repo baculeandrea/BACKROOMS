@@ -5044,7 +5044,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IsometricCamera
   target: {fileID: 1257533531}
-  distance: 25
+  distance: 20
   smoothTime: 0.2
 --- !u!1001 &339847966
 PrefabInstance:
@@ -5618,7 +5618,7 @@ Light:
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 0.45207065, g: 0.5, b: 0.2948113, a: 1}
-  m_Intensity: 2
+  m_Intensity: 0.56
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208

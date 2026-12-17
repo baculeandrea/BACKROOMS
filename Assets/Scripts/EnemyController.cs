@@ -17,6 +17,7 @@ public class EnemyController : MonoBehaviour
     [SerializeField]
     private Transform player;
 
+    [SerializeField] private Animator playerAnimator;
 
     [SerializeField]
     private Transform[] waypoints;
@@ -106,9 +107,14 @@ public class EnemyController : MonoBehaviour
     private float hitRadius = 0.6f;
 
 
-
     [SerializeField]
     private LayerMask hitMask;
+
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip sonidoDeteccion;
+    [SerializeField] private AudioClip sonidoDerrota;
+
+    private bool jugadorDetectadoAntes = false;
 
 
 
@@ -261,6 +267,12 @@ public class EnemyController : MonoBehaviour
         // Miramos una sola vez por frame si ha visto o no al jugador
         seesPlayer = CanSeePlayer();
 
+        if (seesPlayer && !jugadorDetectadoAntes)
+        {
+            audioSource.PlayOneShot(sonidoDeteccion);
+        }
+
+        jugadorDetectadoAntes = seesPlayer;
 
         // Comprobamos la percepción aquí y no en cada estado
         // y guardamos el resultado en el campo seesPlayer
@@ -596,7 +608,6 @@ public class EnemyController : MonoBehaviour
 
     public void DealDamage()
     {
-        // Nos aseguramos de estar en el estado attack y de que el player esté referenciado
         if (state != EnemyState.Attack || player == null)
         {
             return;
@@ -607,61 +618,72 @@ public class EnemyController : MonoBehaviour
 
         if (hits.Length > 0)
         {
-            SceneManager.LoadScene("GameOver");
+            StartCoroutine(Derrota());
         }
-
-        //// VERSIÓN 1: DISTANCIA Y ÁNGULO
-        //Vector3 toPlayer = player.position - transform.position;
-        //toPlayer.y = 0f;
-        //// Miramos si el jugador está cerca (con un margen de 20% más respecto a attackDistance)
-        //bool inRange = toPlayer.magnitude <= attackDistance * 1.2f;
-        //// Si está dentro de nuestro rango de ataque (60 convendría una variable)
-        //bool inFront = Vector3.Angle(transform.forward, toPlayer) <= 60f;
-
-
-        //if (!inRange || !inFront)
-        //{
-        //    Debug.Log("GOLPE FALLADO");
-        //    return;
-        //}
-
-
-        //PlayerHealth health = player.GetComponent<PlayerHealth>();
-
-
-        //if (health != null)
-        //{
-        //    health.TakeDamage(attackDamage);
-        //}
-
-
-        //health?.TakeDamage(attackDamage);
-
-
-        // VERSIÓN 2: OVERLAP SPHERE
-        // Creamos una esfera delante del enemigo y obtenemos
-        // todos los objetos que estén en la hitmask
-
-
-        // Creamos el centro de la esfera delante de nosotors
-        //  Vector3 hitCenter = transform.position + transform.forward * hitForwardOffset;
-
-
-        // Obtenemos todos los colliders que chocan con la esfera
-        // hitCenter: posición del centro de la esfera
-        // hitMask: las máscaras a las que puede afectar la esfera
-        // hitRadius: el radio de la propia esfera
-        // QueryTriggerInteraction.Ignore: ignoramos los triggers
-        //Collider[] hits = Physics.OverlapSphere(hitCenter, hitRadius, hitMask, QueryTriggerInteraction.Ignore);
-
-
-        //foreach (Collider hit in hits)
-        //{
-        //    StartCoroutine(GameOver());
-        //}
-
-
     }
+
+    private IEnumerator Derrota()
+    {
+        playerAnimator.SetTrigger("Hit");
+        audioSource.PlayOneShot(sonidoDerrota);
+
+        yield return new WaitForSeconds(2.2f);
+
+        SceneManager.LoadScene("GameOver");
+    }
+
+    //// VERSIÓN 1: DISTANCIA Y ÁNGULO
+    //Vector3 toPlayer = player.position - transform.position;
+    //toPlayer.y = 0f;
+    //// Miramos si el jugador está cerca (con un margen de 20% más respecto a attackDistance)
+    //bool inRange = toPlayer.magnitude <= attackDistance * 1.2f;
+    //// Si está dentro de nuestro rango de ataque (60 convendría una variable)
+    //bool inFront = Vector3.Angle(transform.forward, toPlayer) <= 60f;
+
+
+    //if (!inRange || !inFront)
+    //{
+    //    Debug.Log("GOLPE FALLADO");
+    //    return;
+    //}
+
+
+    //PlayerHealth health = player.GetComponent<PlayerHealth>();
+
+
+    //if (health != null)
+    //{
+    //    health.TakeDamage(attackDamage);
+    //}
+
+
+    //health?.TakeDamage(attackDamage);
+
+
+    // VERSIÓN 2: OVERLAP SPHERE
+    // Creamos una esfera delante del enemigo y obtenemos
+    // todos los objetos que estén en la hitmask
+
+
+    // Creamos el centro de la esfera delante de nosotors
+    //  Vector3 hitCenter = transform.position + transform.forward * hitForwardOffset;
+
+
+    // Obtenemos todos los colliders que chocan con la esfera
+    // hitCenter: posición del centro de la esfera
+    // hitMask: las máscaras a las que puede afectar la esfera
+    // hitRadius: el radio de la propia esfera
+    // QueryTriggerInteraction.Ignore: ignoramos los triggers
+    //Collider[] hits = Physics.OverlapSphere(hitCenter, hitRadius, hitMask, QueryTriggerInteraction.Ignore);
+
+
+    //foreach (Collider hit in hits)
+    //{
+    //    StartCoroutine(GameOver());
+    //}
+
+
+
 
     //Dibuja "ayudas visuales" en la escena (en este caso solo cuando el objeto 
     // este seleccionado)

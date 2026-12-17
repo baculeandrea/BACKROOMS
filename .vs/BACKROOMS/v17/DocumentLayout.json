@@ -1,30 +1,38 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\",
+  "WorkspaceRootPath": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\JumpLinks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\JumpLinks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|c:\\users\\andrea\\desktop\\backshot\\backrooms\\assets\\scripts\\enemigosonido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemigosonido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|c:\\users\\andrea\\desktop\\backshot\\backrooms\\assets\\scripts\\sonidopuerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sonidopuerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\EnemyAnimationEvents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\EnemyAnimationEvents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\assets\\scripts\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\EnemyController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\EnemyController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\assets\\scripts\\sonidoboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sonidoboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\Key.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Key.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\assets\\scripts\\audioboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audioboton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\Inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\assets\\scripts\\tiempotranscurrido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tiempotranscurrido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\assets\\scripts\\victoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\victoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\assets\\scripts\\datospartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE34851-93EB-EE0B-CE45-8DF2EF88E8D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\datospartida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,77 +47,100 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "JumpLinks.cs",
-              "DocumentMoniker": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\JumpLinks.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\JumpLinks.cs",
-              "ToolTip": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\JumpLinks.cs",
-              "RelativeToolTip": "Assets\\Scripts\\JumpLinks.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBkAAAAuAAAAAAAAAA==",
+              "Title": "EnemigoSonido.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\EnemigoSonido.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemigoSonido.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\EnemigoSonido.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemigoSonido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T01:22:29.928Z",
+              "WhenOpened": "2026-12-17T01:20:31.644Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "PlayerMovement.cs",
-              "DocumentMoniker": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\PlayerMovement.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
-              "ToolTip": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\PlayerMovement.cs",
-              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAAFEAAABwAAAAAAAAAA==",
+              "Title": "sonidopuerta.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\sonidopuerta.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\sonidopuerta.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\sonidopuerta.cs",
+              "RelativeToolTip": "Assets\\Scripts\\sonidopuerta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T01:18:15.449Z",
+              "WhenOpened": "2026-12-17T00:55:10.586Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Inventory.cs",
-              "DocumentMoniker": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\Inventory.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Inventory.cs",
-              "ToolTip": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\Inventory.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Inventory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:38:08.268Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Key.cs",
-              "DocumentMoniker": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\Key.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Key.cs",
-              "ToolTip": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\Key.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Key.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:35:52.742Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EnemyController.cs",
-              "DocumentMoniker": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\EnemyController.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyController.cs",
-              "ToolTip": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\EnemyController.cs",
-              "RelativeToolTip": "Assets\\Scripts\\EnemyController.cs",
-              "ViewState": "AgIAAP8AAAAAAAAAAAAAABwBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T11:01:35.439Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "EnemyAnimationEvents.cs",
-              "DocumentMoniker": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\EnemyAnimationEvents.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyAnimationEvents.cs",
-              "ToolTip": "C:\\Users\\samy7\\Desktop\\CIFOG\\runner_cao_andrea\\BACKROOMS\\Assets\\Scripts\\EnemyAnimationEvents.cs",
-              "RelativeToolTip": "Assets\\Scripts\\EnemyAnimationEvents.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Title": "EnemyController.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\EnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyController.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\EnemyController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyController.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAcwNsAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T10:49:37.779Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-17T00:29:47.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Audioboton.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\Audioboton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Audioboton.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\Audioboton.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Audioboton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T23:56:26.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SonidoBoton.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\SonidoBoton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SonidoBoton.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\SonidoBoton.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SonidoBoton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T23:47:22.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tiempotranscurrido.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\Tiempotranscurrido.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Tiempotranscurrido.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\Tiempotranscurrido.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Tiempotranscurrido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T23:37:59.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatosPartida.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\DatosPartida.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DatosPartida.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\DatosPartida.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DatosPartida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T23:23:08.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Victoria.cs",
+              "DocumentMoniker": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\Victoria.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Victoria.cs",
+              "ToolTip": "C:\\Users\\andrea\\Desktop\\backshot\\BACKROOMS\\Assets\\Scripts\\Victoria.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Victoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T23:18:30.847Z"
             }
           ]
         }

@@ -120,7 +120,7 @@ public class EnemyController : MonoBehaviour
 
     private NavMeshAgent agent;
 
-
+    public bool puedeMoverse = true;
 
     private EnemyState state;
 
@@ -251,7 +251,11 @@ public class EnemyController : MonoBehaviour
     void Update()
     {
 
-
+        if (!puedeMoverse)
+        {
+            animator.SetFloat(speedHash, 0f);
+            return;
+        }
 
         if (Door.AlarmaActivada)
         {
@@ -618,6 +622,7 @@ public class EnemyController : MonoBehaviour
 
         if (hits.Length > 0)
         {
+            player.GetComponent<PlayerMovement>().puedeMoverse = false;
             StartCoroutine(Derrota());
         }
     }

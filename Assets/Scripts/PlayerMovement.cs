@@ -21,7 +21,7 @@ public class PlayerMovement : MonoBehaviour
 
     private bool isGrounded;
     private InputSystem_Actions actions;
-
+    public bool puedeMoverse = true;
     private Animator animator;
 
     private int speedHash = Animator.StringToHash("Speed");
@@ -55,6 +55,13 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+
+        if (!puedeMoverse)
+        {
+            verticalVelocity = 0f;
+            animator.SetFloat(speedHash, 0f);
+            return;
+        }
         isGrounded = controller.isGrounded;
         Vector2 input = actions.Player.Move.ReadValue<Vector2>();
         Vector3 camForward = cameraTransform.forward;

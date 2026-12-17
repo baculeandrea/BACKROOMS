@@ -8,7 +8,7 @@ public class Tiempotranscurrido : MonoBehaviour
 
     void Update()
     {
-        float tiempo = Time.timeSinceLevelLoad;
+        float tiempo = DatosPartida.tiempoFinal;
 
         int minutos = Mathf.FloorToInt(tiempo / 60f);
         int segundos = Mathf.FloorToInt(tiempo % 60f);
